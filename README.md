@@ -155,3 +155,10 @@ while  True:
         query(True)
         continue
 day20
+
+while  True:
+    keyboard_input = main()
+    if keyboard_input == "1":
+        query(True)
+        continue
+day21
