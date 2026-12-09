@@ -208,3 +208,12 @@ def main ():
     print("退出\t[输4]")
     return  input("输入选择：")
     day27
+def main ():
+    print("----主菜单----")
+    print(f"{name},你好欢迎请选择操作")
+    print("查余额\t[输1]")
+    print("存款\t[输2]")
+    print("取款\t[输3]")
+    print("退出\t[输4]")
+    return  input("输入选择：")
+    day28
