@@ -244,3 +244,10 @@ def main ():
     print("退出\t[输4]")
     return  input("输入选择：")
     day31
+def  get_money(num):
+    global money
+    money -= num
+    print("-----取款-----")
+    print(f"{name}你好取款{num}成功")
+    query(False)
+      day32
